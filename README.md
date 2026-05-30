@@ -30,7 +30,7 @@ Large data files, pretrained evaluator weights, GloVe-style word vectors, and tr
 
 - Pretrained generation model: [Google Drive](https://drive.google.com/file/d/1goV_5yn2dMcU0KaZ0Yxq8uUkXr4XhErD/view?usp=drive_link)
 - Pretrained evaluator model: [Google Drive](https://drive.google.com/file/d/1gHBp51_HEHb14kV77GRsqS8QOF0-e9bB/view?usp=drive_link)
-- EMO dataset: [Google Drive](https://drive.google.com/file/d/15Cdw8LuAqyz33VHCX4CguNeJUwf_TmmR/view?usp=drive_link)
+- NSFE dataset: [Google Drive](https://drive.google.com/file/d/15Cdw8LuAqyz33VHCX4CguNeJUwf_TmmR/view?usp=drive_link)
 
 After downloading, place or extract them manually using this layout:
 
