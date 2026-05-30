@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.env
+.venv/
+venv/
+env/
+
+# Logs and generated outputs
+*.log
+runs/
+wandb/
+outputs/
+
+# Project generated files
+checkpoints/
+
+# Large local data/assets. Keep small placeholder docs in Git if needed.
+data/emo/demo_data/
+data/emo/texts/
+data/emo/*.txt
+data/emo/*.bak
+data/emo/rename_mapping.*
+data/glove/
+data/pretrained_models/
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
