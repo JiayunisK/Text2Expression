@@ -14,14 +14,3 @@ ddim:
   scheduler_class: DDIMScheduler
   additional_params:
     clip_sample: false
-
-deis:
-  scheduler_class: DEISMultistepScheduler
-  additional_params:
-    num_train_timesteps: 1000
-    # use_karras_sigmas: true
-
-pndm:
-  scheduler_class: PNDMScheduler
-  additional_params:
-    num_train_timesteps: 1000
